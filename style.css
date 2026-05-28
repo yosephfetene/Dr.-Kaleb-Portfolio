@@ -1,0 +1,377 @@
+﻿:root {
+    --page-bg: #f4f7ff;
+    --surface: #ffffff;
+    --surface-strong: #e6e9ff;
+    --border: #d8dcf7;
+    --text: #1f2430;
+    --muted: #606b82;
+    --accent: #333f9a;
+    --accent-soft: #eef1ff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--page-bg);
+    color: var(--text);
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+button,
+a {
+    font: inherit;
+}
+
+#intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.2rem 1.5rem 0.4rem;
+}
+
+#name {
+    margin: 0;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 0.01em;
+}
+
+nav {
+    padding: 0 1.5rem 1.5rem;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.85rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.7rem 1.2rem;
+    border-radius: 999px;
+    color: var(--text);
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav a:hover,
+.nav a:focus-visible {
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+
+.hero {
+    padding: 2.5rem 1.5rem 0;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+}
+
+#img1 {
+    width: min(26rem, 100%);
+    border-radius: 1.5rem;
+    box-shadow: 0 24px 60px rgba(51, 63, 154, 0.12);
+}
+
+.hero-copy .eyebrow {
+    margin: 0 0 0.9rem;
+    font-size: 0.82rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.hero-copy h1 {
+    margin: 0 0 1.25rem;
+    font-size: clamp(2rem, 4vw, 3.6rem);
+    line-height: 1.05;
+}
+
+.hero-copy p.lead {
+    max-width: 44rem;
+    margin: 0 0 1.6rem;
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+#idcv,
+#idbt {
+    min-width: 10rem;
+    min-height: 3rem;
+    border-radius: 1rem;
+    border: none;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    cursor: pointer;
+}
+
+#idcv {
+    background: var(--accent);
+    color: #fff;
+}
+
+#idbt {
+    background: #fff;
+    color: var(--accent);
+    border: 1px solid var(--border);
+}
+
+#idcv:hover,
+#idbt:hover {
+    transform: translateY(-1px);
+}
+
+#idbt:hover {
+    background: rgba(51, 63, 154, 0.08);
+}
+
+.section-label {
+    margin: 0 auto 0.55rem;
+    text-align: center;
+    color: var(--accent);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.section-title {
+    margin: 0 0 2rem;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+#hnext {
+    display: grid;
+    gap: 1.5rem;
+    padding: 2.5rem 1.5rem 0;
+}
+
+#img2 {
+    width: 100%;
+    max-height: 22rem;
+    border-radius: 1rem;
+}
+
+.overview-content {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.overview-cards {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+}
+
+.info-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 1.1rem;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.info-card .icon {
+    width: 2rem;
+    height: 2rem;
+}
+
+.info-card .edu {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.info-card ul {
+    margin: 0;
+    padding-left: 1.1rem;
+    color: var(--muted);
+}
+
+.info-card li {
+    margin-bottom: 0.65rem;
+}
+
+.overview-text {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 1.1rem;
+    padding: 1.8rem;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.experience {
+    padding: 2rem 1.5rem 0;
+}
+
+#exp1 {
+    display: grid;
+    gap: 1rem;
+}
+
+.xp {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 1.1rem;
+    padding: 1.5rem;
+    color: var(--text);
+}
+
+.xp p,
+.xp li {
+    margin: 0.6rem 0 0;
+}
+
+.xp .edu {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.skill-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.skill-list li {
+    margin: 0.5rem 0 0;
+}
+
+#contact {
+    padding: 2rem 1.5rem 2.5rem;
+}
+
+.contact-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 1.1rem;
+    padding: 1.75rem;
+    text-align: center;
+}
+
+.contact-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    width: min(100%, 22rem);
+    margin: 0 auto;
+    padding: 0.95rem 1.25rem;
+    border-radius: 1rem;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    border: 1px solid transparent;
+}
+
+.contact-button img {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.e-icon {
+    width: 1.2rem;
+    height: 1.2rem;
+}
+
+.footer {
+    background: var(--accent);
+    color: #fff;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.footer p {
+    margin: 0.35rem 0;
+}
+
+@media screen and (min-width: 728px) {
+    body {
+        font-size: 1rem;
+    }
+
+    #intro {
+        padding: 1.5rem 3rem 0.4rem;
+    }
+
+    nav {
+        padding: 0 3rem 1.5rem;
+    }
+
+    .nav {
+        justify-content: flex-end;
+    }
+
+    .hero {
+        padding: 3.5rem 3rem 0;
+    }
+
+    #hnext {
+        grid-template-columns: minmax(18rem, 1.2fr) minmax(18rem, 1fr);
+        align-items: start;
+    }
+
+    .overview-content {
+        gap: 1.5rem;
+    }
+
+    .overview-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #exp1 {
+        grid-template-columns: repeat(3, minmax(18rem, 1fr));
+    }
+
+    .contact-card {
+        padding: 2rem;
+    }
+}
